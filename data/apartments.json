@@ -212924,7 +212924,7 @@
       "bathrooms": 2,
       "sqft": 1380,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7962269,
       "lon": -122.4556498,
@@ -212932,7 +212932,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-04T07:06:26.914Z"
+      "added_at": "2026-12-04T07:06:26.914Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-04T16:43:30.607Z"
     },
     {
       "id": "rf_202682471",
@@ -212973,6 +212975,63 @@
       "added_by": "redfin",
       "source": "redfin",
       "added_at": "2026-12-04T07:06:26.914Z"
+    },
+    {
+      "id": "cl_8010840315",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-available-now-bdrm/8010840315.html",
+      "address": "Available now! 3 BDRM apartment homes at Baker Beach!",
+      "neighborhood": "Laurel Hts / Presidio",
+      "price": 6200,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 840,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7935,
+      "lon": -122.4783,
+      "notes": "From Craigslist · posted Dec 4, 4:42 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-04T16:43:30.607Z"
+    },
+    {
+      "id": "cl_8010690705",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-top-floor-apartment/8010690705.html",
+      "address": "top floor apartment beautiful bldg hardwood laundry backyard FREE appl",
+      "neighborhood": "Lower Pac Hts",
+      "price": 4500,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 750,
+      "available": null,
+      "status": "to_see",
+      "laundry": "shared",
+      "lat": 37.7846,
+      "lon": -122.4451,
+      "notes": "From Craigslist · posted Dec 4, 7:57 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-04T16:43:30.607Z"
+    },
+    {
+      "id": "cl_8010839331",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-attractsgood-atmosphere/8010839331.html",
+      "address": "Attracts,Good atmosphere to enjoy",
+      "neighborhood": "Bayview",
+      "price": 3600,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7309,
+      "lon": -122.3886,
+      "notes": "From Craigslist · posted Dec 4, 4:41 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-04T16:43:30.607Z"
     }
   ]
 }
