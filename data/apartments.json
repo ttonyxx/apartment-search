@@ -217310,14 +217310,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7538,
       "lon": -122.4264,
       "notes": "From Craigslist · posted Dec 10, 11:46 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-10T23:51:36.269Z"
+      "added_at": "2026-12-10T23:51:36.269Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T00:47:55.657Z"
     },
     {
       "id": "cl_8013850287",
@@ -217329,14 +217331,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7538,
       "lon": -122.4264,
       "notes": "From Craigslist · posted Dec 10, 11:35 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-10T23:51:36.269Z"
+      "added_at": "2026-12-10T23:51:36.269Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T00:47:55.657Z"
     },
     {
       "id": "cl_8014030221",
@@ -219182,14 +219186,16 @@
       "bathrooms": null,
       "sqft": 1724,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7812,
       "lon": -122.4891,
       "notes": "From Craigslist · posted Dec 13, 10:50 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-14T04:14:14.127Z"
+      "added_at": "2026-12-14T04:14:14.127Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T00:47:55.657Z"
     },
     {
       "id": "cl_8015752416",
@@ -220209,14 +220215,16 @@
       "bathrooms": null,
       "sqft": 1036,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7685,
       "lon": -122.4435,
       "notes": "From Craigslist · posted Dec 16, 7:00 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-16T07:54:46.372Z"
+      "added_at": "2026-12-16T07:54:46.372Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T00:47:55.657Z"
     },
     {
       "id": "cl_8016697872",
@@ -220266,14 +220274,16 @@
       "bathrooms": null,
       "sqft": 2010,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7877,
       "lon": -122.4358,
       "notes": "From Craigslist · posted Dec 16, 4:02 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-16T07:54:46.372Z"
+      "added_at": "2026-12-16T07:54:46.372Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T00:47:55.657Z"
     },
     {
       "id": "cl_8016712938",
@@ -220914,6 +220924,63 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-16T18:44:47.689Z"
+    },
+    {
+      "id": "cl_8017210542",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-bedroom-upstairs/8017210542.html",
+      "address": "2 Bedroom Upstairs Apartment for rent",
+      "neighborhood": "Stockton",
+      "price": 1550,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 900,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7384,
+      "lon": -122.5046,
+      "notes": "From Craigslist · posted Dec 16, 9:28 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T00:47:55.657Z"
+    },
+    {
+      "id": "cl_8017074132",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-open-thu-515pm-545pm-deck/8017074132.html",
+      "address": "OPEN THU 5:15pm-5:45pm. Deck/Yard,Pkg Avail(732 San Jose Avenue)",
+      "neighborhood": "Bernal Heights",
+      "price": 6495,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7434,
+      "lon": -122.4229,
+      "notes": "From Craigslist · posted Dec 16, 5:57 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T00:47:55.657Z"
+    },
+    {
+      "id": "cl_8016776586",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-open-thu-645pm-715pm/8016776586.html",
+      "address": "OPEN THU 6:45pm-7:15pm. 2-Level Home,Pet Friendly,Pkg,Yard(491 Gates)",
+      "neighborhood": "Bernal Heights",
+      "price": 5995,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7372,
+      "lon": -122.4141,
+      "notes": "From Craigslist · posted Dec 16, 12:18 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T00:47:55.657Z"
     }
   ]
 }
