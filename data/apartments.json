@@ -220566,14 +220566,16 @@
       "bathrooms": null,
       "sqft": 632,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7791,
       "lon": -122.4142,
       "notes": "From Craigslist · posted Dec 15, 10:29 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-16T07:54:46.372Z"
+      "added_at": "2026-12-16T07:54:46.372Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T23:26:52.756Z"
     },
     {
       "id": "cl_8016580323",
@@ -220585,14 +220587,16 @@
       "bathrooms": null,
       "sqft": 632,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7791,
       "lon": -122.4142,
       "notes": "From Craigslist · posted Dec 15, 6:34 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-16T07:54:46.372Z"
+      "added_at": "2026-12-16T07:54:46.372Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T23:26:52.756Z"
     },
     {
       "id": "cl_8016874107",
@@ -221138,14 +221142,16 @@
       "bathrooms": null,
       "sqft": 930,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7206,
       "lon": -122.4554,
       "notes": "From Craigslist · posted Dec 17, 12:43 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-17T14:09:26.983Z"
+      "added_at": "2026-12-17T14:09:26.983Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T23:26:52.756Z"
     },
     {
       "id": "cl_8017413393",
@@ -221300,6 +221306,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-17T19:36:31.534Z"
+    },
+    {
+      "id": "cl_8017731972",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spacious-bed-two-bath-home/8017731972.html",
+      "address": "Spacious 3 Bed Two Bath Home",
+      "neighborhood": "City Of San Francisco",
+      "price": 3950,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 930,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7206,
+      "lon": -122.4554,
+      "notes": "From Craigslist · posted Dec 17, 9:46 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T23:26:52.756Z"
+    },
+    {
+      "id": "cl_8013057948",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-beautiful-3br-1ba-top/8013057948.html",
+      "address": "Beautiful 3BR/1BA Top-Floor Flat in the Richmond District – Garage Par",
+      "neighborhood": "Richmond / Seacliff",
+      "price": 6900,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 1390,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7818,
+      "lon": -122.4905,
+      "notes": "From Craigslist · posted Dec 17, 7:07 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T23:26:52.756Z"
     }
   ]
 }
