@@ -205615,14 +205615,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7863,
       "lon": -122.4169,
       "notes": "From Craigslist · posted Nov 16, 7:13 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-11-16T20:07:04.469Z"
+      "added_at": "2026-11-16T20:07:04.469Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T14:09:26.983Z"
     },
     {
       "id": "cl_8001574776",
@@ -220939,14 +220941,16 @@
       "bathrooms": null,
       "sqft": 900,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7384,
       "lon": -122.5046,
       "notes": "From Craigslist · posted Dec 16, 9:28 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-17T00:47:55.657Z"
+      "added_at": "2026-12-17T00:47:55.657Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T14:09:26.983Z"
     },
     {
       "id": "cl_8017074132",
@@ -220996,14 +221000,16 @@
       "bathrooms": null,
       "sqft": 930,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7206,
       "lon": -122.4554,
       "notes": "From Craigslist · posted Dec 17, 6:26 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-17T06:57:56.101Z"
+      "added_at": "2026-12-17T06:57:56.101Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T14:09:26.983Z"
     },
     {
       "id": "cl_8017332303",
@@ -221015,14 +221021,16 @@
       "bathrooms": null,
       "sqft": 1113,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7668,
       "lon": -122.418,
       "notes": "From Craigslist · posted Dec 17, 2:33 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-17T06:57:56.101Z"
+      "added_at": "2026-12-17T06:57:56.101Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T14:09:26.983Z"
     },
     {
       "id": "cl_8017334325",
@@ -221034,14 +221042,16 @@
       "bathrooms": null,
       "sqft": 1248,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7977,
       "lon": -122.4007,
       "notes": "From Craigslist · posted Dec 17, 2:07 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-17T06:57:56.101Z"
+      "added_at": "2026-12-17T06:57:56.101Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-17T14:09:26.983Z"
     },
     {
       "id": "cl_8017339392",
@@ -221099,6 +221109,63 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-17T06:57:56.101Z"
+    },
+    {
+      "id": "cl_8017433625",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spacious-bed-two-bath-home/8017433625.html",
+      "address": "Spacious 3 Bed Two Bath Home",
+      "neighborhood": "City Of San Francisco",
+      "price": 3950,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 930,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7206,
+      "lon": -122.4554,
+      "notes": "From Craigslist · posted Dec 17, 12:43 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T14:09:26.983Z"
+    },
+    {
+      "id": "cl_8017413393",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-beautifully-remodeled-2br/8017413393.html",
+      "address": "Beautifully Remodeled 2BR in RUSSIAN HILL APARTMENT!",
+      "neighborhood": "Russian Hill",
+      "price": 3354,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 1000,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7928,
+      "lon": -122.4252,
+      "notes": "From Craigslist · posted Dec 17, 10:37 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T14:09:26.983Z"
+    },
+    {
+      "id": "cl_8017415745",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-charming-and-beautiful/8017415745.html",
+      "address": "Charming and Beautiful furnished two bed in the Alamo Square!!!",
+      "neighborhood": "Alamo Square / Nopa",
+      "price": 3685,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7683,
+      "lon": -122.4436,
+      "notes": "From Craigslist · posted Dec 17, 10:36 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-17T14:09:26.983Z"
     }
   ]
 }
