@@ -213845,14 +213845,16 @@
       "bathrooms": null,
       "sqft": 2536,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7327,
       "lon": -122.4761,
       "notes": "From Craigslist · posted Dec 5, 6:57 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-05T22:57:33.604Z"
+      "added_at": "2026-12-05T22:57:33.604Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-18T04:40:41.617Z"
     },
     {
       "id": "cl_8011495452",
@@ -216091,7 +216093,7 @@
       "bathrooms": 1,
       "sqft": 1100,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7107642,
       "lon": -122.4321692,
@@ -216099,7 +216101,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-08T16:23:23.760Z"
+      "added_at": "2026-12-08T16:23:23.760Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-18T04:40:41.617Z"
     },
     {
       "id": "rf_206033756",
@@ -221123,14 +221127,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": "shared",
       "lat": 37.7942,
       "lon": -122.4141,
       "notes": "From Craigslist · posted Dec 17, 4:10 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-17T06:57:56.101Z"
+      "added_at": "2026-12-17T06:57:56.101Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-18T04:40:41.617Z"
     },
     {
       "id": "cl_8017433625",
@@ -221344,6 +221350,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-17T23:26:52.756Z"
+    },
+    {
+      "id": "cl_8017872075",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-affordable-bedroom/8017872075.html",
+      "address": "Affordable 2-Bedroom Apartment near Union Square!",
+      "neighborhood": "Nob Hill",
+      "price": 3680,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 865,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7873,
+      "lon": -122.416,
+      "notes": "From Craigslist · posted Dec 18, 4:13 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-18T04:40:41.617Z"
+    },
+    {
+      "id": "cl_8017822914",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-tmlp-12-mo-luxury-high/8017822914.html",
+      "address": "TMLP 12-mo. | Luxury high-rise with top tier amenities and handcrafted",
+      "neighborhood": "Downtown / Civic / Van Ness",
+      "price": 4278,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 632,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7791,
+      "lon": -122.4142,
+      "notes": "From Craigslist · posted Dec 18, 1:13 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-18T04:40:41.617Z"
     }
   ]
 }
