@@ -213403,14 +213403,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7587,
       "lon": -122.433,
       "notes": "From Craigslist · posted Dec 4, 6:09 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-04T23:41:05.611Z"
+      "added_at": "2026-12-04T23:41:05.611Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-19T00:19:32.068Z"
     },
     {
       "id": "cl_8010991233",
@@ -221633,14 +221635,16 @@
       "bathrooms": null,
       "sqft": 1025,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7603,
       "lon": -122.3914,
       "notes": "From Craigslist · posted Dec 18, 8:41 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-18T20:59:17.846Z"
+      "added_at": "2026-12-18T20:59:17.846Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-19T00:19:32.068Z"
     },
     {
       "id": "cl_8018206560",
@@ -221652,14 +221656,16 @@
       "bathrooms": null,
       "sqft": 800,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7413,
       "lon": -122.4227,
       "notes": "From Craigslist · posted Dec 18, 8:46 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-18T20:59:17.846Z"
+      "added_at": "2026-12-18T20:59:17.846Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-19T00:19:32.068Z"
     },
     {
       "id": "cl_8013521526",
@@ -221831,6 +221837,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-18T20:59:17.846Z"
+    },
+    {
+      "id": "cl_8018262558",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-stunning-3br-2ba-flat-in/8018262558.html",
+      "address": "Stunning 3BR/2BA Flat in the Heart of the Mission",
+      "neighborhood": "Mission District",
+      "price": 6495,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7708,
+      "lon": -122.4217,
+      "notes": "From Craigslist · posted Dec 18, 10:10 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-19T00:19:32.068Z"
+    },
+    {
+      "id": "cl_8018333703",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-new-year-new-home-new-san/8018333703.html",
+      "address": "New Year. New Home. New San Francisco View.",
+      "neighborhood": "Inner Sunset / UCSF",
+      "price": 4295,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7455,
+      "lon": -122.4518,
+      "notes": "From Craigslist · posted Dec 19, 12:04 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-19T00:19:32.068Z"
     }
   ]
 }
