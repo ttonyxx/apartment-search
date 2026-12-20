@@ -211289,14 +211289,16 @@
       "bathrooms": null,
       "sqft": 1000,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7602,
       "lon": -122.4021,
       "notes": "From Craigslist · posted Dec 1, 5:25 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-01T09:50:48.180Z"
+      "added_at": "2026-12-01T09:50:48.180Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-20T19:57:01.588Z"
     },
     {
       "id": "cl_8008949781",
@@ -216963,14 +216965,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7255,
       "lon": -122.3942,
       "notes": "From Craigslist · posted Dec 9, 6:01 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-10T06:38:06.334Z"
+      "added_at": "2026-12-10T06:38:06.334Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-20T19:57:01.588Z"
     },
     {
       "id": "cl_8013487902",
@@ -217797,14 +217801,16 @@
       "bathrooms": null,
       "sqft": 901,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7786,
       "lon": -122.3912,
       "notes": "From Craigslist · posted Dec 11, 7:57 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-12T07:29:13.327Z"
+      "added_at": "2026-12-12T07:29:13.327Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-20T19:57:01.588Z"
     },
     {
       "id": "cl_8014815315",
@@ -222726,14 +222732,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.799,
       "lon": -122.4133,
       "notes": "From Craigslist · posted Dec 20, 7:00 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-20T10:39:12.499Z"
+      "added_at": "2026-12-20T10:39:12.499Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-20T19:57:01.588Z"
     },
     {
       "id": "cl_8018895873",
