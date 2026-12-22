@@ -210125,14 +210125,16 @@
       "bathrooms": null,
       "sqft": 2500,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.733,
       "lon": -122.3913,
       "notes": "From Craigslist · posted Nov 21, 10:43 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-11-29T00:16:42.771Z"
+      "added_at": "2026-11-29T00:16:42.771Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-22T11:10:24.456Z"
     },
     {
       "id": "cl_8007835308",
@@ -213442,14 +213444,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7725,
       "lon": -122.4147,
       "notes": "From Craigslist · posted Dec 4, 8:35 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-04T23:41:05.611Z"
+      "added_at": "2026-12-04T23:41:05.611Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-22T11:10:24.456Z"
     },
     {
       "id": "cl_8010887193",
@@ -223278,14 +223282,16 @@
       "bathrooms": null,
       "sqft": 800,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7616,
       "lon": -122.4373,
       "notes": "From Craigslist · posted Dec 22, 2:14 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-22T03:08:43.272Z"
+      "added_at": "2026-12-22T03:08:43.272Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-22T11:10:24.456Z"
     },
     {
       "id": "cl_8019744669",
@@ -223297,14 +223303,16 @@
       "bathrooms": null,
       "sqft": 800,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7616,
       "lon": -122.4373,
       "notes": "From Craigslist · posted Dec 22, 2:47 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-22T03:08:43.272Z"
+      "added_at": "2026-12-22T03:08:43.272Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-22T11:10:24.456Z"
     },
     {
       "id": "cl_8019710010",
@@ -223316,14 +223324,16 @@
       "bathrooms": null,
       "sqft": 910,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.8027,
       "lon": -122.4181,
       "notes": "From Craigslist · posted Dec 22, 1:11 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-22T03:08:43.272Z"
+      "added_at": "2026-12-22T03:08:43.272Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-22T11:10:24.456Z"
     },
     {
       "id": "cl_8016724932",
@@ -223400,6 +223410,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-22T03:08:43.272Z"
+    },
+    {
+      "id": "cl_8019758298",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-large-bedroom-bath-home/8019758298.html",
+      "address": "Large 4 Bedroom, 3 Bath home in desireable Parkside / Outer Sunset",
+      "neighborhood": "Sunset / Parkside",
+      "price": 7800,
+      "bedrooms": 4,
+      "bathrooms": null,
+      "sqft": 2200,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7382,
+      "lon": -122.4873,
+      "notes": "From Craigslist · posted Dec 22, 3:17 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-22T11:10:24.456Z"
+    },
+    {
+      "id": "cl_8019824244",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-top-floor-gorgeous/8019824244.html",
+      "address": "TOP FLOOR Gorgeous 2 Bedroom/ 2 Bath Apartment HARDWOOD FLOORS",
+      "neighborhood": "Pacific Heights",
+      "price": 2075,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7995,
+      "lon": -122.4344,
+      "notes": "From Craigslist · posted Dec 22, 10:56 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-22T11:10:24.456Z"
     }
   ]
 }
