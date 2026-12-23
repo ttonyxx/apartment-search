@@ -219267,14 +219267,16 @@
       "bathrooms": null,
       "sqft": 750,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7812,
       "lon": -122.4614,
       "notes": "From Craigslist · posted Dec 14, 3:11 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-14T04:14:14.127Z"
+      "added_at": "2026-12-14T04:14:14.127Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-23T05:26:22.035Z"
     },
     {
       "id": "cl_8015756082",
@@ -223540,6 +223542,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-22T23:45:58.729Z"
+    },
+    {
+      "id": "cl_8020286256",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-bright-bed-bath-apartment/8020286256.html",
+      "address": "Bright 2 Bed/ 2 Bath Apartment in Pacific Heights",
+      "neighborhood": "Pacific Heights",
+      "price": 3680,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 877,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7887,
+      "lon": -122.443,
+      "notes": "From Craigslist · posted Dec 23, 4:58 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-23T05:26:22.035Z"
+    },
+    {
+      "id": "cl_8020035753",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-open-sun-1230pm-100pm-top/8020035753.html",
+      "address": "OPEN SUN 12:30pm-1:00pm Top Flr Full Flat,H/W(340 22nd Avenue)",
+      "neighborhood": "Richmond / Seacliff",
+      "price": 6495,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7814,
+      "lon": -122.4816,
+      "notes": "From Craigslist · posted Dec 22, 7:01 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-23T05:26:22.035Z"
     }
   ]
 }
