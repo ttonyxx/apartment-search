@@ -225876,14 +225876,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7557,
       "lon": -122.4177,
       "notes": "From Craigslist · posted Dec 26, 1:46 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T02:48:49.067Z"
+      "added_at": "2026-12-26T02:48:49.067Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021357634",
@@ -225895,14 +225897,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7627,
       "lon": -122.4313,
       "notes": "From Craigslist · posted Dec 26, 1:46 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T02:48:49.067Z"
+      "added_at": "2026-12-26T02:48:49.067Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021366772",
@@ -226019,14 +226023,16 @@
       "bathrooms": null,
       "sqft": 700,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7967,
       "lon": -122.4135,
       "notes": "From Craigslist · posted Dec 26, 4:57 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021390787",
@@ -226057,14 +226063,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7782,
       "lon": -122.404,
       "notes": "From Craigslist · posted Dec 26, 6:26 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021383347",
@@ -226076,14 +226084,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7761,
       "lon": -122.4369,
       "notes": "From Craigslist · posted Dec 26, 4:16 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021411925",
@@ -226095,14 +226105,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.731,
       "lon": -122.4314,
       "notes": "From Craigslist · posted Dec 26, 8:07 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021414640",
@@ -226114,14 +226126,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7953,
       "lon": -122.4385,
       "notes": "From Craigslist · posted Dec 26, 8:41 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021388939",
@@ -226133,14 +226147,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7856,
       "lon": -122.4358,
       "notes": "From Craigslist · posted Dec 26, 4:53 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021390901",
@@ -226152,14 +226168,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7975,
       "lon": -122.41,
       "notes": "From Craigslist · posted Dec 26, 5:07 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021399664",
@@ -226171,14 +226189,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.771,
       "lon": -122.4418,
       "notes": "From Craigslist · posted Dec 26, 6:11 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T09:34:34.510Z"
+      "added_at": "2026-12-26T09:34:34.510Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021411127",
@@ -226228,14 +226248,16 @@
       "bathrooms": null,
       "sqft": 2350,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7671,
       "lon": -122.4476,
       "notes": "From Craigslist · posted Dec 26, 11:05 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021445522",
@@ -226266,14 +226288,16 @@
       "bathrooms": null,
       "sqft": 897,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7376,
       "lon": -122.424,
       "notes": "From Craigslist · posted Dec 26, 12:53 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021428362",
@@ -226285,14 +226309,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7813,
       "lon": -122.4167,
       "notes": "From Craigslist · posted Dec 26, 11:21 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021427843",
@@ -226304,14 +226330,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7813,
       "lon": -122.4167,
       "notes": "From Craigslist · posted Dec 26, 11:17 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021427459",
@@ -226323,14 +226351,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7813,
       "lon": -122.4167,
       "notes": "From Craigslist · posted Dec 26, 11:14 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021431242",
@@ -226342,14 +226372,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7309,
       "lon": -122.3886,
       "notes": "From Craigslist · posted Dec 26, 11:47 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021430696",
@@ -226361,14 +226393,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7509,
       "lon": -122.4153,
       "notes": "From Craigslist · posted Dec 26, 11:42 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021424180",
@@ -226380,14 +226414,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7755,
       "lon": -122.4362,
       "notes": "From Craigslist · posted Dec 26, 10:40 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-26T16:06:01.130Z"
+      "added_at": "2026-12-26T16:06:01.130Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-26T20:41:06.220Z"
     },
     {
       "id": "cl_8021432721",
