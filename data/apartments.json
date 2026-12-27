@@ -223084,14 +223084,16 @@
       "bathrooms": null,
       "sqft": 1600,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7637,
       "lon": -122.4598,
       "notes": "From Craigslist · posted Dec 21, 12:28 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-21T04:47:59.425Z"
+      "added_at": "2026-12-21T04:47:59.425Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-27T00:26:27.961Z"
     },
     {
       "id": "cl_8019202317",
@@ -223103,14 +223105,16 @@
       "bathrooms": null,
       "sqft": 1600,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7637,
       "lon": -122.4598,
       "notes": "From Craigslist · posted Dec 21, 12:25 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-21T04:47:59.425Z"
+      "added_at": "2026-12-21T04:47:59.425Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-27T00:26:27.961Z"
     },
     {
       "id": "cl_8019267990",
@@ -223595,14 +223599,16 @@
       "bathrooms": null,
       "sqft": 877,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7887,
       "lon": -122.443,
       "notes": "From Craigslist · posted Dec 23, 4:58 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-23T05:26:22.035Z"
+      "added_at": "2026-12-23T05:26:22.035Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-27T00:26:27.961Z"
     },
     {
       "id": "cl_8020035753",
@@ -226443,6 +226449,25 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-26T16:06:01.130Z"
+    },
+    {
+      "id": "cl_8021559312",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spacious-and-sunny-south/8021559312.html",
+      "address": "SPACIOUS AND SUNNY SOUTH FACING 2BD 1BD IN WALKABLE RICHMOND NEIGHBORHOOD",
+      "neighborhood": "Richmond / 21st Ave @ Clement",
+      "price": 4295,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7822,
+      "lon": -122.4819,
+      "notes": "From Craigslist · posted Dec 26, 6:21 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-27T00:26:27.961Z"
     }
   ]
 }
