@@ -226468,6 +226468,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-27T00:26:27.961Z"
+    },
+    {
+      "id": "cl_8021788416",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-stylish-2br-2ba-apartment/8021788416.html",
+      "address": "Stylish 2BR/2BA Apartment in Inner Sunset / UCSF!",
+      "neighborhood": "Inner Sunset / UCSF",
+      "price": 2988,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7622,
+      "lon": -122.4657,
+      "notes": "From Craigslist · posted Dec 27, 4:25 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-27T06:55:47.868Z"
+    },
+    {
+      "id": "cl_8021741667",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-newer-3rd-floor-view/8021741667.html",
+      "address": "Newer 3rd Floor View apartment to Rent",
+      "neighborhood": "Bernal Heights",
+      "price": 4200,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7357,
+      "lon": -122.4191,
+      "notes": "From Craigslist · posted Dec 27, 12:50 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-27T06:55:47.868Z"
     }
   ]
 }
