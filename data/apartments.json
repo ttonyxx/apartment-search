@@ -216647,7 +216647,7 @@
       "bathrooms": 1,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.752408,
       "lon": -122.4068529,
@@ -216655,7 +216655,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-09T02:21:31.738Z"
+      "added_at": "2026-12-09T02:21:31.738Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207287926",
@@ -217970,14 +217972,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7329,
       "lon": -122.4081,
       "notes": "From Craigslist · posted Dec 11, 3:48 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-12T07:29:13.327Z"
+      "added_at": "2026-12-12T07:29:13.327Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "cl_8014567269",
@@ -227724,14 +227728,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7942,
       "lon": -122.4113,
       "notes": "From Craigslist · posted Dec 29, 6:36 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T07:57:32.905Z"
+      "added_at": "2026-12-29T07:57:32.905Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "cl_8022719388",
@@ -228051,14 +228057,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.782,
       "lon": -122.4795,
       "notes": "From Craigslist · posted Dec 29, 6:32 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "cl_8023057524",
@@ -228091,14 +228099,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7434,
       "lon": -122.4229,
       "notes": "From Craigslist · posted Dec 29, 6:19 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "cl_8022910245",
@@ -228110,14 +228120,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7814,
       "lon": -122.4816,
       "notes": "From Craigslist · posted Dec 29, 6:06 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207505099",
@@ -228129,7 +228141,7 @@
       "bathrooms": 1.5,
       "sqft": 1600,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.782986,
       "lon": -122.4526218,
@@ -228137,7 +228149,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T03:19:30.865Z"
+      "added_at": "2026-12-30T03:19:30.865Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "cl_8023179243",
@@ -228149,14 +228163,16 @@
       "bathrooms": null,
       "sqft": 809,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7952,
       "lon": -122.4135,
       "notes": "From Craigslist · posted Dec 30, 3:28 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "cl_8023229226",
@@ -228187,14 +228203,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7697,
       "lon": -122.4435,
       "notes": "From Craigslist · posted Dec 30, 6:45 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_185877666",
@@ -228206,7 +228224,7 @@
       "bathrooms": 3,
       "sqft": 2597,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7781561,
       "lon": -122.4078356,
@@ -228214,7 +228232,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_182212039",
@@ -228226,7 +228246,7 @@
       "bathrooms": 1,
       "sqft": 919,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7982681,
       "lon": -122.4174152,
@@ -228234,7 +228254,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_177199315",
@@ -228246,7 +228268,7 @@
       "bathrooms": 4,
       "sqft": 2310,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.79957,
       "lon": -122.426169,
@@ -228254,7 +228276,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_40629186",
@@ -228266,7 +228290,7 @@
       "bathrooms": 2,
       "sqft": 1016,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.724843,
       "lon": -122.395188,
@@ -228274,7 +228298,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_195570414",
@@ -228286,7 +228312,7 @@
       "bathrooms": 1,
       "sqft": 1910,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.800431,
       "lon": -122.413759,
@@ -228294,7 +228320,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207506725",
@@ -228306,7 +228334,7 @@
       "bathrooms": 1,
       "sqft": 1038,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7180961,
       "lon": -122.4595218,
@@ -228314,7 +228342,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_102823926",
@@ -228326,7 +228356,7 @@
       "bathrooms": 1,
       "sqft": 705,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.731364,
       "lon": -122.446457,
@@ -228334,7 +228364,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_787911",
@@ -228346,7 +228378,7 @@
       "bathrooms": 2,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7104176,
       "lon": -122.4101349,
@@ -228354,7 +228386,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_684155",
@@ -228366,7 +228400,7 @@
       "bathrooms": 3,
       "sqft": 2204,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7428631,
       "lon": -122.4601636,
@@ -228374,7 +228408,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_198812890",
@@ -228386,7 +228422,7 @@
       "bathrooms": 1,
       "sqft": 1180,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7629324,
       "lon": -122.4862191,
@@ -228394,7 +228430,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_195582763",
@@ -228406,7 +228444,7 @@
       "bathrooms": 2,
       "sqft": 1390,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7943172,
       "lon": -122.4572557,
@@ -228414,7 +228452,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207440444",
@@ -228426,7 +228466,7 @@
       "bathrooms": 1,
       "sqft": 955,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7926067,
       "lon": -122.4776657,
@@ -228434,7 +228474,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207317050",
@@ -228446,7 +228488,7 @@
       "bathrooms": 1,
       "sqft": 902,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7429132,
       "lon": -122.4741824,
@@ -228454,7 +228496,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207317041",
@@ -228466,7 +228510,7 @@
       "bathrooms": 1,
       "sqft": 741,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7803304,
       "lon": -122.4737508,
@@ -228474,7 +228518,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_1847586",
@@ -228486,7 +228532,7 @@
       "bathrooms": 4,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7566124,
       "lon": -122.4919682,
@@ -228494,7 +228540,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_1993356",
@@ -228506,7 +228554,7 @@
       "bathrooms": 2,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7709185,
       "lon": -122.4216419,
@@ -228514,7 +228562,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207443127",
@@ -228526,7 +228576,7 @@
       "bathrooms": 2,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7814212,
       "lon": -122.4814307,
@@ -228534,7 +228584,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_193927562",
@@ -228546,7 +228598,7 @@
       "bathrooms": 1,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7715572,
       "lon": -122.4211949,
@@ -228554,7 +228606,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
     },
     {
       "id": "rf_207443015",
@@ -228566,7 +228620,7 @@
       "bathrooms": 1.5,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.745417,
       "lon": -122.452529,
@@ -228574,7 +228628,204 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T11:38:51.176Z"
+      "added_at": "2026-12-30T11:38:51.176Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "cl_8023258215",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-bd-ba-close-to-everything/8023258215.html",
+      "address": "2 bd 1 ba, close to everything",
+      "neighborhood": "City Of San Francisco",
+      "price": 2165,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7646,
+      "lon": -122.4642,
+      "notes": "From Craigslist · posted Dec 30, 1:39 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "cl_8023233156",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-dolores-park-valencia/8023233156.html",
+      "address": "Dolores Park - Valencia Corridor - In Noe Valley 2 - 3 Bb Flat - Video",
+      "neighborhood": "Mission District",
+      "price": 5500,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7539,
+      "lon": -122.4264,
+      "notes": "From Craigslist · posted Dec 30, 4:51 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "cl_8023437006",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-3br-1ba-great-loc-th/8023437006.html",
+      "address": "3BR/1BA, Great Loc! (312 20th Avenue)",
+      "neighborhood": "Richmond / Seacliff",
+      "price": 6000,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.782,
+      "lon": -122.4795,
+      "notes": "From Craigslist · posted Dec 30, 6:58 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "cl_8023432563",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-deck-yardpkg-avail732-san/8023432563.html",
+      "address": "Deck/Yard,Pkg Avail(732 San Jose Avenue)",
+      "neighborhood": "Bernal Heights",
+      "price": 6250,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7434,
+      "lon": -122.4229,
+      "notes": "From Craigslist · posted Dec 30, 6:51 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "cl_8023430670",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-top-flr-full-flath-w340/8023430670.html",
+      "address": "Top Flr Full Flat,H/W(340 22nd Avenue)",
+      "neighborhood": "Richmond / Seacliff",
+      "price": 6500,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7814,
+      "lon": -122.4816,
+      "notes": "From Craigslist · posted Dec 30, 6:48 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "rf_1666149",
+      "url": "https://www.redfin.com/CA/San-Francisco/761-Commercial-St-94108/apartment/1666149",
+      "address": "761 Commercial St",
+      "neighborhood": "",
+      "price": 2600,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "sqft": 1000,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7938024,
+      "lon": -122.405587,
+      "notes": "From Redfin · updated Dec 30, 1:49 PM",
+      "seen_by": [],
+      "added_by": "redfin",
+      "source": "redfin",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "rf_194785989",
+      "url": "https://www.redfin.com/CA/San-Francisco/744-Clementina-St/apartment/194785989",
+      "address": "744-746 Clementina St",
+      "neighborhood": "",
+      "price": 2698,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "sqft": 693,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.774943,
+      "lon": -122.411496,
+      "notes": "From Redfin · updated Dec 30, 1:51 PM",
+      "seen_by": [],
+      "added_by": "redfin",
+      "source": "redfin",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "rf_12277092",
+      "url": "https://www.redfin.com/CA/San-Francisco/1973-Oak-St-94117/home/12277092",
+      "address": "1973 Oak St",
+      "neighborhood": "",
+      "price": 6500,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "sqft": 1773,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7710353,
+      "lon": -122.4516668,
+      "notes": "From Redfin · updated Dec 30, 1:52 PM",
+      "seen_by": [],
+      "added_by": "redfin",
+      "source": "redfin",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "rf_196218282",
+      "url": "https://www.redfin.com/CA/San-Francisco/2009-Balboa-St-94121/home/196218282",
+      "address": "2009 Balboa St",
+      "neighborhood": "",
+      "price": 2200,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "sqft": null,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.776344,
+      "lon": -122.4804584,
+      "notes": "From Redfin · updated Dec 30, 1:53 PM",
+      "seen_by": [],
+      "added_by": "redfin",
+      "source": "redfin",
+      "added_at": "2026-12-30T19:13:58.640Z"
+    },
+    {
+      "id": "rf_1853056",
+      "url": "https://www.redfin.com/CA/San-Francisco/170-Blake-St-94118/apartment/1853056",
+      "address": "170 Blake St",
+      "neighborhood": "",
+      "price": 2900,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "sqft": null,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7810731,
+      "lon": -122.4507159,
+      "notes": "From Redfin · updated Dec 30, 1:49 PM",
+      "seen_by": [],
+      "added_by": "redfin",
+      "source": "redfin",
+      "added_at": "2026-12-30T19:13:58.640Z"
     }
   ]
 }
