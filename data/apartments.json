@@ -227701,14 +227701,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7999,
       "lon": -122.4285,
       "notes": "From Craigslist · posted Dec 29, 6:24 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T07:57:32.905Z"
+      "added_at": "2026-12-29T07:57:32.905Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8022710700",
@@ -227739,14 +227741,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7973,
       "lon": -122.419,
       "notes": "From Craigslist · posted Dec 29, 7:33 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T07:57:32.905Z"
+      "added_at": "2026-12-29T07:57:32.905Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8022631335",
@@ -227779,7 +227783,7 @@
       "bathrooms": 2,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7412191,
       "lon": -122.44761,
@@ -227787,7 +227791,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-29T07:57:32.905Z"
+      "added_at": "2026-12-29T07:57:32.905Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8022806208",
@@ -227900,14 +227906,16 @@
       "bathrooms": null,
       "sqft": 1200,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7528,
       "lon": -122.4253,
       "notes": "From Craigslist · posted Dec 29, 10:01 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8023048569",
@@ -227919,14 +227927,16 @@
       "bathrooms": null,
       "sqft": 830,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7899,
       "lon": -122.4259,
       "notes": "From Craigslist · posted Dec 29, 10:04 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8023011858",
@@ -227938,14 +227948,16 @@
       "bathrooms": null,
       "sqft": 690,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7197,
       "lon": -122.47,
       "notes": "From Craigslist · posted Dec 29, 9:06 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8022984423",
@@ -227957,14 +227969,16 @@
       "bathrooms": null,
       "sqft": 680,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7783,
       "lon": -122.4385,
       "notes": "From Craigslist · posted Dec 29, 8:45 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8022979047",
@@ -227976,14 +227990,16 @@
       "bathrooms": null,
       "sqft": 645,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.783,
       "lon": -122.4524,
       "notes": "From Craigslist · posted Dec 29, 8:29 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8022943401",
@@ -228052,14 +228068,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7567,
       "lon": -122.4917,
       "notes": "From Craigslist · posted Dec 29, 10:06 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T22:37:26.001Z"
+      "added_at": "2026-12-29T22:37:26.001Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-30T03:19:30.865Z"
     },
     {
       "id": "cl_8022919365",
@@ -228098,6 +228116,26 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2026-12-29T22:37:26.001Z"
+    },
+    {
+      "id": "rf_207505099",
+      "url": "https://www.redfin.com/CA/San-Francisco/39-Cook-St-94118/unit-1/home/207505099",
+      "address": "39 Cook St Unit 1",
+      "neighborhood": "",
+      "price": 7900,
+      "bedrooms": 4,
+      "bathrooms": 1.5,
+      "sqft": 1600,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.782986,
+      "lon": -122.4526218,
+      "notes": "From Redfin · updated Dec 30, 2:46 AM",
+      "seen_by": [],
+      "added_by": "redfin",
+      "source": "redfin",
+      "added_at": "2026-12-30T03:19:30.865Z"
     }
   ]
 }
