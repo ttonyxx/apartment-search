@@ -216120,14 +216120,16 @@
       "bathrooms": null,
       "sqft": 0,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7603,
       "lon": -122.5081,
       "notes": "From Craigslist · posted Dec 8, 5:39 AM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-08T16:23:23.760Z"
+      "added_at": "2026-12-08T16:23:23.760Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T07:48:30.559Z"
     },
     {
       "id": "rf_207275308",
@@ -227570,14 +227572,16 @@
       "bathrooms": null,
       "sqft": 621,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": "in_unit",
       "lat": 37.785,
       "lon": -122.4162,
       "notes": "From Craigslist · posted Dec 28, 10:44 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-29T00:34:08.324Z"
+      "added_at": "2026-12-29T00:34:08.324Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T07:48:30.559Z"
     },
     {
       "id": "cl_8022405912",
@@ -228745,7 +228749,7 @@
       "bathrooms": 1,
       "sqft": 1000,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7938024,
       "lon": -122.405587,
@@ -228753,7 +228757,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T19:13:58.640Z"
+      "added_at": "2026-12-30T19:13:58.640Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T07:48:30.559Z"
     },
     {
       "id": "rf_194785989",
@@ -228765,7 +228771,7 @@
       "bathrooms": 1,
       "sqft": 693,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.774943,
       "lon": -122.411496,
@@ -228773,7 +228779,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T19:13:58.640Z"
+      "added_at": "2026-12-30T19:13:58.640Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T07:48:30.559Z"
     },
     {
       "id": "rf_12277092",
@@ -228807,7 +228815,7 @@
       "bathrooms": 1,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.776344,
       "lon": -122.4804584,
@@ -228815,7 +228823,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T19:13:58.640Z"
+      "added_at": "2026-12-30T19:13:58.640Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T07:48:30.559Z"
     },
     {
       "id": "rf_1853056",
@@ -228827,7 +228837,7 @@
       "bathrooms": 2,
       "sqft": null,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7810731,
       "lon": -122.4507159,
@@ -228835,7 +228845,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-30T19:13:58.640Z"
+      "added_at": "2026-12-30T19:13:58.640Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T07:48:30.559Z"
     },
     {
       "id": "cl_8023532847",
@@ -228847,14 +228859,16 @@
       "bathrooms": null,
       "sqft": 900,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.79,
       "lon": -122.4256,
       "notes": "From Craigslist · posted Dec 30, 10:28 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-31T00:55:57.565Z"
+      "added_at": "2026-12-31T00:55:57.565Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T07:48:30.559Z"
     },
     {
       "id": "cl_8023555839",
@@ -228932,6 +228946,83 @@
       "added_by": "redfin",
       "source": "redfin",
       "added_at": "2026-12-31T00:55:57.565Z"
+    },
+    {
+      "id": "cl_8023649907",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spacious-3br-2ba-upper/8023649907.html",
+      "address": "Spacious 3BR / 2BA Upper-Level Home with Private Backyard & Parking",
+      "neighborhood": "Sunset / Parkside",
+      "price": 5995,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 1300,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7387,
+      "lon": -122.4894,
+      "notes": "From Craigslist · posted Dec 31, 3:00 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T07:48:30.559Z"
+    },
+    {
+      "id": "cl_8023688316",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-ocean-view-3br-2ba-condo/8023688316.html",
+      "address": "Ocean View 3BR/2BA | Condo-Quality | Garage Parking | W/D | Steps to Beach",
+      "neighborhood": "San Francisco / Sunset / Parkside",
+      "price": 6750,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 1400,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7355,
+      "lon": -122.5058,
+      "notes": "From Craigslist · posted Dec 31, 5:42 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T07:48:30.559Z"
+    },
+    {
+      "id": "cl_8023687932",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-apartment-for-rent-walk/8023687932.html",
+      "address": "Apartment for rent / walk to SFSU & CCSF",
+      "neighborhood": "Ingleside / SFSU / CCSF",
+      "price": 2600,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7218,
+      "lon": -122.4602,
+      "notes": "From Craigslist · posted Dec 31, 5:16 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T07:48:30.559Z"
+    },
+    {
+      "id": "rf_194790145",
+      "url": "https://www.redfin.com/CA/San-Francisco/529-533-4th-Ave-94118/home/194790145",
+      "address": "529-533 4th Ave",
+      "neighborhood": "",
+      "price": 5650,
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "sqft": 971,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7785676,
+      "lon": -122.4622866,
+      "notes": "From Redfin · updated Dec 31, 6:30 AM",
+      "seen_by": [],
+      "added_by": "redfin",
+      "source": "redfin",
+      "added_at": "2026-12-31T07:48:30.559Z"
     }
   ]
 }
