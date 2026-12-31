@@ -211296,14 +211296,16 @@
       "bathrooms": null,
       "sqft": 900,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7048,
       "lon": -122.4692,
       "notes": "From Craigslist · posted Nov 30, 11:58 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-01T09:50:48.180Z"
+      "added_at": "2026-12-01T09:50:48.180Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T16:07:15.195Z"
     },
     {
       "id": "cl_8008942557",
@@ -228937,7 +228939,7 @@
       "bathrooms": 1.5,
       "sqft": 1600,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.782986,
       "lon": -122.4526218,
@@ -228945,7 +228947,9 @@
       "seen_by": [],
       "added_by": "redfin",
       "source": "redfin",
-      "added_at": "2026-12-31T00:55:57.565Z"
+      "added_at": "2026-12-31T00:55:57.565Z",
+      "prev_status": "to_see",
+      "off_market_at": "2026-12-31T16:07:15.195Z"
     },
     {
       "id": "cl_8023649907",
@@ -229023,6 +229027,63 @@
       "added_by": "redfin",
       "source": "redfin",
       "added_at": "2026-12-31T07:48:30.559Z"
+    },
+    {
+      "id": "cl_8023758948",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-quiet-bed-apartment-stern/8023758948.html",
+      "address": "Quiet 2 Bed Apartment w/ Stern Grove Views & 2 Car Garage!",
+      "neighborhood": "Marina / Cow Hollow",
+      "price": 3595,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 1100,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7971,
+      "lon": -122.4304,
+      "notes": "From Craigslist · posted Dec 31, 2:50 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T16:07:15.195Z"
+    },
+    {
+      "id": "cl_8023731324",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-marina-bed-parking-laundry/8023731324.html",
+      "address": "Marina 2-bed w/Parking  Laundry",
+      "neighborhood": "Marina / Cow Hollow",
+      "price": 3588,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 600,
+      "available": null,
+      "status": "to_see",
+      "laundry": "shared",
+      "lat": 37.7985,
+      "lon": -122.4425,
+      "notes": "From Craigslist · posted Dec 31, 12:52 PM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T16:07:15.195Z"
+    },
+    {
+      "id": "cl_8023706130",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-dolores-park-valencia/8023706130.html",
+      "address": "Dolores Park - Valencia Corridor - In Noe Valley 2 - 3 Bb Flat - Video",
+      "neighborhood": "Noe Valley",
+      "price": 5500,
+      "bedrooms": 3,
+      "bathrooms": null,
+      "sqft": 0,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7538,
+      "lon": -122.4264,
+      "notes": "From Craigslist · posted Dec 31, 8:04 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2026-12-31T16:07:15.195Z"
     }
   ]
 }
