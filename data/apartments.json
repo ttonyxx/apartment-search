@@ -211739,14 +211739,16 @@
       "bathrooms": null,
       "sqft": 1120,
       "available": null,
-      "status": "to_see",
+      "status": "off_market",
       "laundry": null,
       "lat": 37.7156,
       "lon": -122.4479,
       "notes": "From Craigslist · posted Dec 1, 8:11 PM",
       "seen_by": [],
       "added_by": "craigslist",
-      "added_at": "2026-12-02T07:41:28.626Z"
+      "added_at": "2026-12-02T07:41:28.626Z",
+      "prev_status": "to_see",
+      "off_market_at": "2027-01-01T12:21:08.638Z"
     },
     {
       "id": "cl_8009518773",
@@ -229263,6 +229265,44 @@
       "seen_by": [],
       "added_by": "craigslist",
       "added_at": "2027-01-01T03:37:10.698Z"
+    },
+    {
+      "id": "cl_8024122371",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spacious-bed-bath/8024122371.html",
+      "address": "Spacious 2 bed/ 2 bath Apartment in Panhandle",
+      "neighborhood": "USF / Panhandle",
+      "price": 3595,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 1300,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7729,
+      "lon": -122.4318,
+      "notes": "From Craigslist · posted Jan 1, 8:12 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2027-01-01T12:21:08.638Z"
+    },
+    {
+      "id": "cl_8024100507",
+      "url": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-amazing-bed-bath/8024100507.html",
+      "address": "Amazing 2 bed/ 2 bath apartment in Russian Hill",
+      "neighborhood": "Russian Hill",
+      "price": 3619,
+      "bedrooms": 2,
+      "bathrooms": null,
+      "sqft": 932,
+      "available": null,
+      "status": "to_see",
+      "laundry": null,
+      "lat": 37.7992,
+      "lon": -122.4191,
+      "notes": "From Craigslist · posted Jan 1, 6:38 AM",
+      "seen_by": [],
+      "added_by": "craigslist",
+      "added_at": "2027-01-01T12:21:08.638Z"
     }
   ]
 }
